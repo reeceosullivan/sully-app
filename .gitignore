@@ -1,0 +1,4 @@
+check/media/
+check/pictures/
+__pycache__/
+*.zip
